@@ -104,23 +104,45 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Politecnico Di Torino Agentic Access](https://apis.io/agentic-access/politecnico-di-torino/politecnico-di-torino-agentic-access/)
+- [Politecnico di Torino Agentic Access](https://apis.io/agentic-access/politecnico-di-torino/politecnico-di-torino-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (56)
 
 The data models the API reads and writes.
 
 - [Announcement](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-announcement/)
+- [BookExamRequest](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-book-exam-request/)
 - [Booking](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-booking/)
+- [BookingSeats](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-booking-seats/)
+- [BookingSlot](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-booking-slot/)
+- [BookingTopic](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-booking-topic/)
+- [Building](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-building/)
+- [Course](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-course/)
+- [CourseAssignment](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-course-assignment/)
+- [CourseNotices](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-course-notices/)
+- [CourseStatistics](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-course-statistics/)
+- [CreateBookingRequest](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-create-booking-request/)
+- [CreateTicketRequest](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-create-ticket-request/)
+- [Degree](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-degree/)
+- [DepartmentsResponse](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-departments-response/)
+- [EnrolMfaRequest](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-enrol-mfa-request/)
+- [EuropeanStudentCard](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-european-student-card/)
 - [Exam](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-exam/)
-- [Student](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-student/)
+- [ExamGrade](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-exam-grade/)
+- [FreeRoom](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-free-room/)
+- [Guide](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-guide/)
+- [Identity](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-identity/)
+- [JobOffer](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-job-offer/)
+- [JobOfferOverview](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-job-offer-overview/)
+- [Lecture](https://apis.io/schemas/politecnico-di-torino/politecnico-di-torino-lecture/)
+- …and 31 more published on APIs.io
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Politecnico Di Torino Exam Structure](https://apis.io/json-structure/politecnico-di-torino/politecnico-di-torino-exam-structure/)
-- [Politecnico Di Torino Student Structure](https://apis.io/json-structure/politecnico-di-torino/politecnico-di-torino-student-structure/)
+- [Politecnico di Torino Exam Structure](https://apis.io/json-structure/politecnico-di-torino/politecnico-di-torino-exam-structure/)
+- [Politecnico di Torino Student Structure](https://apis.io/json-structure/politecnico-di-torino/politecnico-di-torino-student-structure/)
 
 #### JSON-LD (1)
 
@@ -138,9 +160,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Politecnico Di Torino Getannouncements Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getAnnouncements-example/)
-- [Politecnico Di Torino Getexams Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getExams-example/)
-- [Politecnico Di Torino Getstudent Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getStudent-example/)
+- [Politecnico di Torino Getannouncements Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getAnnouncements-example/)
+- [Politecnico di Torino Getexams Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getExams-example/)
+- [Politecnico di Torino Getstudent Example](https://apis.io/examples/politecnico-di-torino/politecnico-di-torino-getStudent-example/)
 
 #### Collections (15)
 
@@ -162,6 +184,12 @@ Postman and Open Collection request collections.
 - [Polito Students API — Surveys](https://apis.io/collections/politecnico-di-torino/open-politecnico-di-torino-surveys-api/)
 - [Polito Students API — Tickets](https://apis.io/collections/politecnico-di-torino/open-politecnico-di-torino-tickets-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Politecnico di Torino Places Api Certification Overlay](https://apis.io/overlays/politecnico-di-torino/politecnico-di-torino-places-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -173,26 +201,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Politecnico Di Torino Authentication](https://apis.io/security/politecnico-di-torino/politecnico-di-torino-authentication/)
-- [Politecnico Di Torino Domain Security](https://apis.io/security/politecnico-di-torino/politecnico-di-torino-domain-security/)
+- [Politecnico di Torino Authentication](https://apis.io/security/politecnico-di-torino/politecnico-di-torino-authentication/)
+- [Politecnico di Torino Domain Security](https://apis.io/security/politecnico-di-torino/politecnico-di-torino-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Politecnico Di Torino Plans Pricing](https://apis.io/plans/politecnico-di-torino/politecnico-di-torino-plans-pricing/)
+- [Politecnico di Torino Plans Pricing](https://apis.io/plans/politecnico-di-torino/politecnico-di-torino-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Politecnico Di Torino Rate Limits](https://apis.io/rate-limits/politecnico-di-torino/politecnico-di-torino-rate-limits/)
+- [Politecnico di Torino Rate Limits](https://apis.io/rate-limits/politecnico-di-torino/politecnico-di-torino-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Politecnico Di Torino Finops](https://apis.io/finops/politecnico-di-torino/politecnico-di-torino-finops/)
+- [Politecnico di Torino Finops](https://apis.io/finops/politecnico-di-torino/politecnico-di-torino-finops/)
 
 ## Where to find this API
 
@@ -204,16 +232,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 51.7 |
+| Contract quality | 59.3 |
 | Contract governance | 13.6 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
 **Agent readiness 27.9** — agent-aware
 
@@ -238,6 +266,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.6** — Education & Research
 
