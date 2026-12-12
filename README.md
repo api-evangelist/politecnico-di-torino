@@ -72,7 +72,7 @@ Politecnico di Torino (PoliTO) is Italy's oldest technical university, founded i
 
 Everything profiled for Politecnico di Torino is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/politecnico-di-torino/](https://apis.io/providers/politecnico-di-torino/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (23)
 
 - [PoliTO Students App (mobile backend client)](https://apis.io/apis/politecnico-di-torino/students-app/) — Politecnico di Torino's official React Native mobile applications for students and faculty, open-sourced under EUPL-1.2 in the verified @polito GitHub…
 - [PoliTO Open Data](https://apis.io/apis/politecnico-di-torino/open-data/) — Institutional open-data portal publishing freely reusable academic datasets — study programmes and courses, student enrolment, international students,…
@@ -95,6 +95,8 @@ Everything profiled for Politecnico di Torino is published on APIs.io rather tha
 - [Politecnico di Torino Tickets API](https://apis.io/apis/politecnico-di-torino/politecnico-di-torino-tickets-api/) — Tickets resources of the Polito Students API, split per tag from openapi/_original/. Operated by Politecnico di Torino on app.didattica.polito.it; the…
 - [Politecnico di Torino Campus API](https://apis.io/apis/politecnico-di-torino/politecnico-di-torino-campus-api/) — Campus building and room lookup.
 - [Politecnico di Torino Directory API](https://apis.io/apis/politecnico-di-torino/politecnico-di-torino-directory-api/) — People, department and teaching lookup behind the polito.it site search.
+- [Politecnico di Torino Emergencies API](https://apis.io/apis/politecnico-di-torino/politecnico-di-torino-emergencies-api/) — The Emergencies API from Politecnico di Torino, for emergencies.
+- [Politecnico di Torino Event Admissions API](https://apis.io/apis/politecnico-di-torino/politecnico-di-torino-event-admissions-api/) — The Event Admissions API from Politecnico di Torino, for event admissions.
 
 ### Published properties
 
